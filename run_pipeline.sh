@@ -6,7 +6,7 @@ set -e
 
 source .env
 
-PDF_DIR=${PDF_SOURCE_DIR:-"/mnt/agent-workspace/Investigación/Cholula-Papers/"}
+PDF_DIR=${PDF_SOURCE_DIR:-"/mnt/agent-workspace/Investigacion/Cholula-Papers/"}
 FIGURES_DIR="./figures"
 EXTRACTED_JSON="./data/extracted_figures.json"
 V1_CSV="./data/raw_extracted.csv"
